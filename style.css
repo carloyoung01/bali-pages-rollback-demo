@@ -1,0 +1,8 @@
+:root { color-scheme: light; font: 16px/1.65 system-ui, sans-serif; color: #172b40; background: #edf6fb; }
+body { margin: 0; }
+main { box-sizing: border-box; width: min(46rem, 100%); padding: 2rem 1.25rem; margin: auto; }
+.brand, a { color: #075c72; font-weight: 750; }
+h1 { font-size: clamp(2rem, 7vw, 4rem); line-height: 1.1; margin: 1rem 0; }
+section { padding: 1rem 1.25rem; margin-top: 1.5rem; background: white; border-radius: 0.75rem; }
+.note { color: #405870; }
+a:focus-visible { outline: 3px solid #075c72; outline-offset: 4px; }
